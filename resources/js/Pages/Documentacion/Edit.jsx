@@ -102,7 +102,7 @@ export default function Edit({ documento }) {
           encType="multipart/form-data"
           className="space-y-5"
         >
-          {/* 🏷️ Título */}
+          {/* Título */}
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-1">
               Título
@@ -118,7 +118,7 @@ export default function Edit({ documento }) {
             )}
           </div>
 
-          {/* 📝 Editor Quill */}
+          {/* Editor Quill */}
           <div className="quill-wrapper">
             <label className="block text-sm font-medium text-gray-700 mb-2">
               Contenido
@@ -136,7 +136,7 @@ export default function Edit({ documento }) {
             )}
           </div>
 
-          {/* 🖼️ Portada */}
+          {/* Portada */}
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-1">
               Portada (opcional)
